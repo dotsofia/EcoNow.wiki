@@ -11,11 +11,6 @@ Além disso, essas empresas vão fortalecer sua imagem no mercado, criando uma c
 
 Então, se você é fã de um planeta mais limpo, de recompensas por boas ações e de fazer parte de algo maior, esse aplicativo é pra você! Vamos criar uma comunidade que se engaja com o meio ambiente, se diverte no processo e ainda se beneficia dos prêmios oferecidos pelas empresas parceiras. Tá na hora de transformar a reciclagem em algo divertido, fácil e vantajoso para todos!
 
-
-![arvore](https://github.com/user-attachments/assets/3c5ee122-4121-4bdb-81dd-f9f10aa95e4a)
-
-
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 # Membros do Grupo 
  > Carolina Stancov Cavicchio Miguel - 22.122.017-1  
