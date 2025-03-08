@@ -1,7 +1,7 @@
 Welcome to the EcoNow wiki!                                                                                   
 
 
-Este projeto é uma verdadeira revolução verde! Estamos criando um aplicativo que vai transformar a reciclagem em algo super divertido e recompensador. Com ele, os consumidores poderão devolver materiais recicláveis como plásticos, vidros, papéis e outros, e ainda ganhar recompensas por isso. É a forma mais legal de cuidar do planeta e se sentir bem por estar fazendo a diferença!
+Este projeto é uma verdadeira revolução verde! Estamos criando um aplicativo que vai transformar a sustentabilidade em algo super divertido e recompensador. Com ele, os consumidores poderão devolver materiais recicláveis como plásticos, vidros, papéis e outros, e ainda ganhar recompensas por isso. É a forma mais legal de cuidar do planeta e se sentir bem por estar fazendo a diferença!
 
 O problema é claro: estamos gerando toneladas de resíduos, e o meio ambiente sofre com isso. Mas o que falta para a reciclagem decolar? Incentivos e mais conscientização! E é aí que o nosso app entra para brilhar! Ele vai tornar a reciclagem algo tão simples quanto dar aquele like nas redes sociais – e quem não adora ganhar uma recompensa por fazer algo bom?
 
