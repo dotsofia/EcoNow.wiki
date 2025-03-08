@@ -1,4 +1,6 @@
-Welcome to the EcoNow wiki!
+Welcome to the EcoNow wiki!                                                                                   
+![sustentabilidade](https://github.com/user-attachments/assets/31239f9b-ae01-4cd8-ac5f-8bbb835b57cc)
+
 
 Este projeto é uma verdadeira revolução verde! Estamos criando um aplicativo que vai transformar a reciclagem em algo super divertido e recompensador. Com ele, os consumidores poderão devolver materiais recicláveis como plásticos, vidros, papéis e outros, e ainda ganhar recompensas por isso. É a forma mais legal de cuidar do planeta e se sentir bem por estar fazendo a diferença!
 
