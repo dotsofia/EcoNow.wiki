@@ -5,9 +5,9 @@
 | Pré-condição | - |
 | Pós-condição | Armazenar dados cadastrados do consumidor, possibilitando o
 acesso ao aplicativo |
-Fluxo principal 1. O consumidor solicita o cadastro no aplicativo
+| Fluxo principal | 1. O consumidor solicita o cadastro no aplicativo
 2. O Sistema requisita os dados do consumidor (Nome, e-mail,
 contato, CPF e senha)
 3. O consumidor insere as informações requisitadas
-4. O Sistema valida e armazena os dados do consumidor.
-Fluxo alternativo 1. O consumidor informa os dados a partir d
+4. O Sistema valida e armazena os dados do consumidor. |
+| Fluxo alternativo | 1. O consumidor informa os dados a partir |
