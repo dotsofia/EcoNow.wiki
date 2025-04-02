@@ -3,8 +3,7 @@
 | --------- | ------------------------- |
 | Ator | Consumidor |
 | Pré-condição | - |
-| Pós-condição | Armazenar dados cadastrados do consumidor, possibilitando o
-acesso ao aplicativo |
+| Pós-condição | Armazenar dados cadastrados do consumidor, possibilitando o acesso ao aplicativo |
 | Fluxo principal | 1. O consumidor solicita o cadastro no aplicativo
 2. O Sistema requisita os dados do consumidor (Nome, e-mail,
 contato, CPF e senha)
