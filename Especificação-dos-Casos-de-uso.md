@@ -1,5 +1,6 @@
 ## Nome UC – 01: Realizar Cadastro
 | Descrição | Realizar Cadastro Usuário |
+| --------- | ------------------------- |
 | Ator | Consumidor |
 | Pré-condição | - |
 | Pós-condição | Armazenar dados cadastrados do consumidor, possibilitando o
