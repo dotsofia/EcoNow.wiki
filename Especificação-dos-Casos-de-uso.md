@@ -73,8 +73,7 @@ para análise |
 
 | Nome | UC – 08: Gerar Relatório |
 | --------- | ------------------------- |
-| Descrição | As empresas possuem a opção de gerar um relatório para analisar a
-adesão dos consumidores as suas campanhas |
+| Descrição | As empresas possuem a opção de gerar um relatório para analisar a adesão dos consumidores as suas campanhas |
 | Ator | Empresa |
 | Pré-condição | Ter tido campanhas realizadas |
 | Pós-condição | Acessar relatórios gerados para controle de participação |
