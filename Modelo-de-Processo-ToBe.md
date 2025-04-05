@@ -1,7 +1,1 @@
-![image](https://github.com/user-attachments/assets/63b48863-d683-4b39-a6a3-8d46d92c09d9)
-![image](https://github.com/user-attachments/assets/00e9c0b6-4a3a-4c3d-bdd8-f7f52c9faea4)
-![image](https://github.com/user-attachments/assets/985315bb-3755-489f-9753-7c8bfb299086)
-![image](https://github.com/user-attachments/assets/16d13f05-14b9-4118-930f-6e38e3f319e9)
-![image](https://github.com/user-attachments/assets/34851994-621f-434c-8c1b-489f2a99fc7c)
-![image](https://github.com/user-attachments/assets/47741d77-f816-47d5-b3c5-cb8ee1a71a7d)
-![image](https://github.com/user-attachments/assets/32dda901-2f34-4190-b523-6ca4cc4c8a21)
+![Casos de usos-TOBE drawio](https://github.com/user-attachments/assets/a114df03-d7e1-4fda-84b1-74ecee8f0bd6)
