@@ -8,9 +8,9 @@
 # Identificação dos IC's
 * 
 
-| Data da Modificação | Autor         | Descrição da Modificação                              |
-|---------------------|---------------|--------------------------------------------------------|
-| 2025-04-05          | Sofia Fernandes     | Criação do repositório com os devidos IC's              |
-|          |      |       |
-|           |      |        |
-|         |     |       |
+# Tabela Controle de Versões
+
+| Data da Modificação | Autor         | Descrição da Modificação                              |Versão |
+|---------------------|---------------|--------------------------------------------------------|---------------
+| 2025-04-05          | Sofia Fernandes     | Criação do repositório com os devidos IC's              |1.0|
+
